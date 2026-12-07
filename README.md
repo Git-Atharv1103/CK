@@ -22,7 +22,7 @@ The deployable static site is written to `dist/`. Configure the production host 
 
 ## Included
 
-- Home, About, Products, category pages, eight product detail pages, Services, Our Work, Clients, Contact, Privacy Policy, Terms and a custom 404 page.
+- Home, About, Products, category pages, 86 catalogue product detail pages, Services, Our Work, Clients, Contact, Privacy Policy, Terms and a custom 404 page.
 - Search and category filters, product-specific enquiries, gallery filters and an image lightbox.
 - Responsive mobile navigation, reduced-motion support and accessible form labels and focus styles.
 - Search metadata, Open Graph tags, robots file, sitemap and original SVG brand marks.
@@ -31,6 +31,6 @@ The deployable static site is written to `dist/`. Configure the production host 
 
 The contact form validates name, mobile number, email, message and optional reference-file size. It opens WhatsApp with the enquiry prefilled; no form submission is stored or sent automatically. A selected reference file is not uploaded and must be attached in WhatsApp by the customer. Email delivery, database storage and secure file uploads require a separately configured backend and credentials.
 
-Photography is provided by remote Unsplash image URLs and requires internet access. Product examples and gallery images are illustrative references, not claims of completed Aanant projects. Replace them with company photographs when available. Product data lives in `data.js`.
+Product photos, the brand emblem and client logos reference image assets on the live Aanant Enterprises website supplied for this project. These assets require internet access and will stop rendering if that source site removes or renames them. Product and client data lives in `data.js` and is based on the supplied live site. Confirm business address and GST details before launch because the live site and original brief contain conflicting values.
 
 For static deployment, publish this directory to a host that supports clean URL rewrites to `/index.html` (for example, a static host with an SPA fallback rule). Update `sitemap.xml` with the production domain before launch.
