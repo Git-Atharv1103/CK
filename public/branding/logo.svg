@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" fill="none">
+  <path d="M8 53 28 10h9l20 43H46l-4-9H23l-4 9H8Zm19-17h11l-5.5-13L27 36Z" fill="#FF7629"/>
+  <path d="M14 9h32M28 2v14M6 25h16M40 25h16" stroke="#FF7629" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <text x="68" y="34" fill="#101D32" font-family="Manrope,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="1">AANANT</text>
+  <text x="69" y="51" fill="#697384" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="4.2">ENTERPRISES</text>
+</svg>
